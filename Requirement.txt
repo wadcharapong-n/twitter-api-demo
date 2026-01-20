@@ -1,0 +1,31 @@
+I want to build a community like twitter app. I want you to create ideas on this project.
+I want you to implement features by your idea with a Spring boot Modulith pattern and follow the Rule for Implement
+
+Feature Status:
+- [x] Basic Tweet: Create and Get all tweets.
+- [x] Tweet Management: Ability to delete own tweets.
+- [x] User Management: Support for user profiles (display name, bio).
+- [x] Social Graph: Ability for users to follow and unfollow each other.
+- [x] Tweet Interactions: Like and Unlike tweets.
+- [x] Retweet: Ability to retweet tweets.
+- [x] Search: Ability to search tweets by keyword.
+- [x] Advanced Search: Ability to search tweets by keyword and user.
+- [x] User Management: follower and following.
+- [x] User Management: block and unblock user.
+- [x] User Management: register and login.
+- [x] User Management: reset password.
+- [x] User Management: change password.
+- [x] User Management: edit profile.
+- [x] Suggestion: Tweet suggestion based on user's recent tweets.
+- [x] Suggestion: User suggestion based on user's recent tweets.
+- [x] Suggestion: Tweet suggestion based on user's followers.
+- [x] API Documentation: Added Swagger UI and OpenAPI 3.0 support.
+
+Rule for Implement
+- Must use Spring boot 4.x and Java 25
+- Code coverage 100%
+- All of API must have unit test with Mockito (slide test)
+- All of API must have integration test with RestTestClient
+- If you don't understand, you have a question. You have to ask me.
+- This project must always start server without error
+- All of API Response must be DTO object, must be JSON format and use Mapper for convert Entity to DTO (DTO to Entity too)
